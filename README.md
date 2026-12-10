@@ -25,11 +25,3 @@ uv sync
 5. Käynnistä ohjelma: 
 
 fastapi dev app/main.py
-
-
-
-
-#Omat lisäykset
-uv init
-uv add requests
-..\.venv\Scripts\activate
