@@ -27,4 +27,4 @@ app.add_middleware(
 
 app.include_router(control_sencors.router)
 app.include_router(data_sencors.router)
-# app.include_router(sectors.router)
+app.include_router(sectors.router)

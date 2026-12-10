@@ -2,9 +2,8 @@ from fastapi import HTTPException, Response, status
 from .models import SensorIn, SensorOut
 from sqlmodel import Session, select
 
-# Funktio uuden sensorin luontiin, annetaan tiedot tunniste,
 
-
+# Funktio uuden anturin luontiin, annetaan tiedot: tunniste, lohko, tila.
 def create_new_sencor(session: Session, sencor_in: SensorIn):
     sencor = SensorOut.model_validate(sencor_in)
     session.add(sencor)
