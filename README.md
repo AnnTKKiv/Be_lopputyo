@@ -1,4 +1,4 @@
-1. Aja ensin UV
+1. AJA ENSIN TARVITTAESSA UV
 
 Windows:
 
@@ -8,20 +8,20 @@ Mac tai Linux:
 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-2. Luo virtuaaliympäristö
+2. LUO TARVITTAESSA VIRTUAALIYMPÄRISTÖ
 
 uv venv
 
-3. Aja komento virtuaaliympäristön käynnistämiseksi:
+3. AJA KOMENTO VIRTUAALIYMPÄRISTÖN KÄYNNISTÄMISEKSI
 
 source .venv/bin/activate  # For Linux/Mac
 
 .venv\Scripts\activate     # For Windows
 
-4. Lataa tarvittavat kirjastot:
+4. LATAA TARVITTAVAT KIRJASTOT
 
 uv sync
 
-5. Käynnistä ohjelma: 
+5. KÄYNNISTÄ OHJELMA
 
 fastapi dev app/main.py
