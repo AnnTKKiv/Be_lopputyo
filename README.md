@@ -1,4 +1,4 @@
-1. AJA ENSIN TARVITTAESSA UV
+1. AJA ENSIN UV
 
 Windows:
 
@@ -8,7 +8,7 @@ Mac tai Linux:
 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-2. LUO TARVITTAESSA VIRTUAALIYMPÄRISTÖ
+2. LUO VIRTUAALIYMPÄRISTÖ
 
 uv venv
 
