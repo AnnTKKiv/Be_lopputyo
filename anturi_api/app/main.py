@@ -1,6 +1,6 @@
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
-from .routers import control_sencors, data_sencors, sectors
+from .routers import control_sensors, data_sensors, sectors
 from .database.database import create_db
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -25,6 +25,6 @@ app.add_middleware(
     allow_methods=["*"],
 )
 
-app.include_router(control_sencors.router)
-app.include_router(data_sencors.router)
+app.include_router(control_sensors.router)
+app.include_router(data_sensors.router)
 app.include_router(sectors.router)

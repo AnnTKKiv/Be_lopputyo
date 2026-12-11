@@ -10,5 +10,6 @@ Ensimmäisenä vaiheena aloitin luomalla koodipohjaa VS Codessa. Pohdin ensin mi
 Ratkaisuissa päätin että haluan opetella hieman enemmän UV:n käyttöä, joten otin sen projektin paketinhallintatyökaluksi. UV hallitsee projektissa virtuaaliympäristöä, asentaa paketit ja huolehtii niiden hallinnasta. Tämän avulla nyös projektin sisäiset riippuvuudet pysyvät hyvin hallinnassa sillä uv sync - komento hakee tarvittavat riippuvuudet projektin sisäisistä kansioista. Tämän avulla projekti on helppo ottaa käyttöön eri ympäristöissä.
 RESTAPI
 
+## 4. Mitä opin
 
-## 4. Haasteet ja huomiot
+## 5. Haasteet ja huomiot

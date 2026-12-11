@@ -1,4 +1,4 @@
-1. AJA ENSIN UV
+## 1. AJA ENSIN UV
 
 Windows:
 
@@ -8,20 +8,23 @@ Mac tai Linux:
 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-2. LUO VIRTUAALIYMPÄRISTÖ
+## 2. LUO VIRTUAALIYMPÄRISTÖ
 
 uv venv
 
-3. AJA KOMENTO VIRTUAALIYMPÄRISTÖN KÄYNNISTÄMISEKSI
+## 3. AJA KOMENTO VIRTUAALIYMPÄRISTÖN KÄYNNISTÄMISEKSI
 
 source .venv/bin/activate  # For Linux/Mac
 
 .venv\Scripts\activate     # For Windows
 
-4. LATAA TARVITTAVAT KIRJASTOT
+## 4. LATAA TARVITTAVAT KIRJASTOT
 
 uv sync
 
-5. KÄYNNISTÄ OHJELMA
+## 5. KÄYNNISTÄ TARVITTAVAT PAKETIT
+uv run 
+
+## 6. KÄYNNISTÄ OHJELMA
 
 fastapi dev app/main.py
