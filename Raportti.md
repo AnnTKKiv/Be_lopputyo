@@ -1,15 +1,15 @@
 # Raportti
 
-## 1. Toteutuksen kuvaus
-Suunnittelu vaiheessa sai lueskella ohjeistusta kyllä moneen kertaan. 
+## Toteutuksen kuvaus
+Suunnittelu vaiheen alussa päätin, että alan toteuttamaan projektia hyvin samalta pohjalta kuin kurssin harjoitustehtävätkin olivat. Ajatuksena että kansiorakenne olisi selkeä ja helposti muokattavissa tarpeen vaatiessa. Eli käytin projektin rakenteessa FASTAPI:a ja SQL modelia.
 
-## 2. Työvaiheet
-Ensimmäisenä vaiheena aloitin luomalla koodipohjaa VS Codessa. Pohdin ensin millaisen selkeän kansiorakenteen tekisin projektiin, jolloin kaikki osa-alueet sijoittuisivat loogisesti ja helposti ymmärrettävästi. Menin kansiorakenteen kanssa hyvin samantyylisesti, kuin mitä kurssilla aiemmin tehdyt REST API:t esimerkki ja harjoituskin olivat.
+## Työvaiheet ja ratkaisut
+Ensimmäisenä vaiheena aloitin luomalla koodipohjaa VS Codessa. Pohdin ensin millaisen selkeän kansiorakenteen tekisin projektiin, jolloin kaikki osa-alueet sijoittuisivat loogisesti ja helposti ymmärrettävästi. Menin kansiorakenteen kanssa hyvin samantyylisesti, kuin mitä kurssilla aiemmin tehdyt REST API:t esimerkki ja harjoituskin olivat. Päätin että jaan antureiden osuudet niin, että sen hallinta osuudet, kuten POST, PUT ja DELETE ovat yhdessä tiedostossa ja datan tarkastelu eli GET ovat toisessa tiedostossa. Lohkojen osalta tein vain yhden hallinta tiedoston. Kaikilla osioilla reitit kulkevat routersin kautta, niillä on omat _crud tiedostot, jotka sisältävät funktiot, sekä models.py tiedosto, joka hallitsee luokilla miten tietoa näytetään ja syötetään.
 
-## 3. Ratkaisut
-Ratkaisuissa päätin että haluan opetella hieman enemmän UV:n käyttöä, joten otin sen projektin paketinhallintatyökaluksi. UV hallitsee projektissa virtuaaliympäristöä, asentaa paketit ja huolehtii niiden hallinnasta. Tämän avulla nyös projektin sisäiset riippuvuudet pysyvät hyvin hallinnassa sillä uv sync - komento hakee tarvittavat riippuvuudet projektin sisäisistä kansioista. Tämän avulla projekti on helppo ottaa käyttöön eri ympäristöissä.
-RESTAPI
+Ratkaisuissa päätin myös että haluan opetella hieman enemmän UV:n käyttöä, joten otin sen projektin paketinhallintatyökaluksi. UV hallitsee projektissa virtuaaliympäristöä, asentaa paketit ja huolehtii niiden hallinnasta. Tämän avulla nyös projektin sisäiset riippuvuudet pysyvät hyvin hallinnassa sillä uv sync - komento hakee tarvittavat riippuvuudet projektin sisäisistä kansioista. Tämän avulla projekti on helppo ottaa käyttöön eri ympäristöissä. Se osoittautuikin erittäin helpoksi tehdyksi työkaluksi, kun vain perus idean sai käsitettyä.
 
-## 4. Mitä opin
+## Mitä opin
+Opin ainakin sen kuinka tärkeää on tehdä tällaiset projektit niin, että ne olisi mahdollisimman muunneltavissa, jolloin uusien toiminnallisuuksien lisääminen on helpompaa. Myös mitä enemmän pohjatietoa on aiheesta, sitä helpompi toteutuksen tekeminen. Projektissa huomasi kyllä että tekoälyn käyttö koodissakaan ei ole kovin suoraviivaista vaan vaatii kuitenkin ymmärrystä, siitä mitä taustalla tapahtuu. Kokeilu mielessä testasin, jossain kohtaa miten VS Coden Copilot lähtisi kehittämään jo alkuun luomaani koodipohjaa lisäämällä siihen muutamia antamiani toiminnallisuuksia, mutta nämä jäi käyttöön ottamatta, sillä ratkaisut poikkesivat huomattavasti omasta rakenteestani ja uudet ratkaisut olisivat poikenneet huomattavasti omasta rakenteestani. Tekoäly on siis hyvä työkalu mutta sen käyttöönotto noin hallitsevasti, tällä osaamistasolla vaikeuttaisi koodin ymmärtämistä itselläni, sillä osa ratkaisuista tässä tapauksessa oli hyvin monimutkaisia. Hyvänä tapana itselläni koin tekoälyn avulla koodin pyörittelyn. Opin myös UV:n käyttöä, ymmärrys koodin taustalla parani, sekä kertaus versionhallinnan käytöstä, jota jonkin verran käytin projektissa ja pyrin jatkossa vastaavissa projekteissa enemmän käyttämään.
 
-## 5. Haasteet ja huomiot
+## Haasteet ja huomiot
+Haasteina huomasin kuinka vaikeaa on yrittää tulkita mitä projektissa tulee ottaa huomioon, varsinkin kun lisätietoja ei pysty kyselemään. Yllättävän paljon lopulta oli asioita mitä rupesi miettimään että pitäisikö tämäkin ottaa huomioon. Myös vaikka lukemista huomattavasti helpottaa kun koodin eri osien hallinta on pilkottu eri tiedostoihin, aiheutti se alussa hieman hämmennystä mitä osioita yhdistää missäkin, mutta tämäkin helpottui muutaman osion jälkeen. Paljon tuli asioita pyöriteltyä ja luettua moneen kertaan uudestaan. Tarvittavien operaatioiden hahmottelu oli hieman hankalaa, mutta helpottui kun jakoi näitä niin, että GET tiedostot olivat oma kokonaisuutensa ja hallintaan liittyvät omansa. Paketinhallintaa helpotti huomattavasti UV:n käyttöönotto, jolloin oli helppoa hallita se, että projektin riippuvuudet, sekä virtuaaliympäristö kulkeutuvat projektin mukana.
