@@ -30,3 +30,6 @@ uv run fastapi dev anturi_api/app/main.py
 ```
 
 Avoin API-dokumentaatio löytyy ohjelman käynnistyttyä osoitteesta `(http://127.0.0.1:8000/docs)`.
+
+## HUOM!
+### Testauksessa täytyy luoda ensin edes yksi lohko ennenkuin antureita saa lisättyä projektiin, sillä anturille tulee merkitä lohko, johon se kuuluu. 
