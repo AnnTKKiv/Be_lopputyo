@@ -6,7 +6,9 @@ from ..database.models import SensorOut, SensorIn
 from ..database.database import get_session
 
 router = APIRouter(prefix="/sensors", tags=["check-sensors"])
+
 # Lisää uusi lohko
+
 # Poista lohko
-# Muokkaa lohkoa ja lisää siihen antureita
-# Poista antureita
+# Muokkaa lohkoa (lisää siihen antureita)
+# Muokkaa lohkoa (poista antureita)

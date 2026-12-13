@@ -3,9 +3,7 @@ from .models import SensorIn, SensorOut
 from sqlmodel import Session, select
 
 
-def get_all_sensors(session: Session, sector: str = ""):
-    if sector != "":
-        return session.exec(select(SensorOut).where(SensorOut.sector == sector)).all()
+def get_all_sensors(session: Session):
     return session.exec(select(SensorOut)).all()
 
 

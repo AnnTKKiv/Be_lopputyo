@@ -8,10 +8,10 @@ from ..database.database import get_session
 router = APIRouter(prefix="/sensors", tags=["check-sensors"])
 
 
-# Hae kaikki olemassa olevat anturi.
+# Hae kaikki olemassa olevat anturit.
 @router.get("", response_model=list[SensorOut])
-def get_all_sensors(*, session: Session = Depends(get_session), sector: str = ""):
-    return data_sensors_crud.get_all_sensors(session, sector)
+def get_all_sensors(*, session: Session = Depends(get_session)):
+    return data_sensors_crud.get_all_sensors(session)
 
 
 # Hae anturi ID:n perusteella.
