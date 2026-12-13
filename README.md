@@ -28,6 +28,10 @@ uv sync
 ```powershell
 uv run fastapi dev anturi_api/app/main.py
 ```
+## Tai vaihtoehtoisesti `anturi_api` kansion sisällä:
+```powershell
+uv run fastapi dev app/main.py
+```
 
 Avoin API-dokumentaatio löytyy ohjelman käynnistyttyä osoitteesta `(http://127.0.0.1:8000/docs)`.
 
