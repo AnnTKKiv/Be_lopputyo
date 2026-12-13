@@ -1,4 +1,9 @@
-## 1. AJA ENSIN UV
+# Anturi-API
+
+FastAPI- ja SQLModel-pohjainen taustapalvelu lohkojen, antureiden, lämpötilamittausten ja tilamuutoshistorian hallintaan.
+Käynnistys suoritetaan kehityspuolella.
+
+## 1. AJA ENSIN UV (jos tämä löytyy siirry kohtaan 4.)
 
 Windows:
 
@@ -8,11 +13,11 @@ Mac tai Linux:
 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-## 2. LUO VIRTUAALIYMPÄRISTÖ
+## 2. LUO VIRTUAALIYMPÄRISTÖ (jos tämä löytyy siirry kohtaan 4.)
 
 uv venv
 
-## 3. AJA KOMENTO VIRTUAALIYMPÄRISTÖN KÄYNNISTÄMISEKSI
+## 3. AJA KOMENTO VIRTUAALIYMPÄRISTÖN KÄYNNISTÄMISEKSI 
 
 source .venv/bin/activate  # For Linux/Mac
 
